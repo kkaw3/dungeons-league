@@ -1,1 +1,23 @@
-# dungeons-league
+# Dungeons League
+
+**Genre:** 2.5D Top-Down Action RPG  
+**Engine:** Unity  
+**Platform:** Windows (Playable Demo)
+
+A fast-paced 2.5D top-down action RPG where players fight to survive in perilous dungeons. Choose your hero at the campfire, step through portals to explore increasingly difficult levels, and use collected amber to upgrade your character and dominate the dungeons.
+
+> **Play / Download:** [Dungeons League on itch.io](https://ITCH_IO_LINKINI_BURAYA_YAPISTIR)  
+> *Note: Original Unity project source files were lost after a PC format. The playable Windows build is archived and available on itch.io.*
+
+## Key Features
+- **Dynamic Character Selection:** Tactical hero choice at the campfire UI before entering the dungeon (including distinct combat styles like the Archer).
+- **Progression System:** Defeat enemies to earn EXP and level up; spend collected amber to upgrade Power, Move Speed, and core stats.
+- **Seamless Dungeon Loop:** Portal-based level progression where each new stage brings tougher enemies and greater rewards.
+- **Tactical Combat & Abilities:** Mobile-optimized controls, clone mechanics with transparency effects, and responsive hit feedback.
+- **Persistent Save System:** Saves character level, stats, and collected amber so players can pick up right where they left off.
+
+## How to Play (Windows)
+1. Download `exe.zip` (135 MB) from the [itch.io page](https://ITCH_IO_LINKINI_BURAYA_YAPISTIR).
+2. Extract the entire `.zip` archive to a folder (do not run directly from inside the zip).
+3. Run `Dungeons League.exe`.
+4. If Windows SmartScreen appears, click **More info** → **Run anyway**.
